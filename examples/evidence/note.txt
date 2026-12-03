@@ -1,0 +1,5 @@
+Reviewer note for the approval trace.
+
+The plan was approved by anubhav@example.com on 2026-12-03.
+Reach the reviewer on 98765-43210 if anything is unclear.
+The fetch used token ghp_abcdefghij1234567890 — rotate it after the demo.

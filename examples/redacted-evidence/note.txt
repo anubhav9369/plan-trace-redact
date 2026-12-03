@@ -1,0 +1,5 @@
+Reviewer note for the approval trace.
+
+The plan was approved by [EMAIL] on 2026-12-03.
+Reach the reviewer on [PHONE] if anything is unclear.
+The fetch used token [SECRET] — rotate it after the demo.

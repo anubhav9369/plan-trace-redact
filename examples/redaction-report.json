@@ -1,0 +1,51 @@
+{
+  "events": 5,
+  "redactions": 7,
+  "by_rule": {
+    "credential-url": 1,
+    "assignment": 0,
+    "secret": 1,
+    "email": 1,
+    "phone": 1
+  },
+  "findings": [
+    {
+      "line": 1,
+      "step_id": "s1",
+      "field": "note",
+      "rule": "email",
+      "count": 1
+    },
+    {
+      "line": 2,
+      "step_id": "s1",
+      "field": "note",
+      "rule": "phone",
+      "count": 1
+    },
+    {
+      "line": 3,
+      "step_id": "s2",
+      "field": "note",
+      "rule": "secret",
+      "count": 1
+    },
+    {
+      "line": 4,
+      "step_id": "s2",
+      "field": "note",
+      "rule": "credential-url",
+      "count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "file": "note.txt",
+      "redacted": true,
+      "redactions": 3,
+      "sha256": "3d625671cc0eb53f854d7300d36a2b93523a6ee0f61fb7208e8629a563f52bf5"
+    }
+  ],
+  "clean": false,
+  "trace": "leaky-trace.jsonl"
+}
